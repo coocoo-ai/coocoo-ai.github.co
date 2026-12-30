@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-01T18:38:00Z",
+  "posts": [
+    {
+      "id": "2026-12-01-bolt-client-alpha",
+      "title": "Bolt Client Is Now in Alpha",
+      "date": "2026-12-01",
+      "author": "Bolt Team",
+      "tag": "Update",
+      "summary": "Bolt Client enters Alpha: a PvP-focused Minecraft launcher for profiles, Modrinth mods, and cosmetics.",
+      "body": "Bolt Client has entered Alpha! The launcher is designed to help PvP players set up and manage their Minecraft client.\n\nAlpha features include custom profiles, Modrinth search and Fabric mod installation, Minecraft launch management, and an account-linked cosmetics wardrobe with cape previews.\n\nThe bundled Bolt Client mod currently supports Minecraft 1.21.11. This is an early test release, so features may change and you may encounter bugs. Thanks for helping test Bolt Client; feedback is welcome.",
+      "link": null
+    }
+  ]
+}
