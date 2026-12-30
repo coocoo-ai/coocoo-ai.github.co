@@ -1,1 +1,1 @@
-# coocoo-ai.github.co
+# This is for news on Bolt Launcher
